@@ -1,7 +1,7 @@
 // Composición de escalas (anexos B y C) y tablas de conversión (anexo D) del manual MCMI-IV, baremos españoles.
 // proto: ítems prototípicos (2 puntos). otros: no prototípicos (1 punto).
 // Un número NEGATIVO es un ítem inverso: puntúa si se responde FALSO. El manual no publica la dirección;
-// está deducida del contenido (ver LEEME.md).
+// está deducida del contenido (ver README.md).
 const SCALES = {
 "1":{n:"Esquizoide",g:"P",max:23,proto:[6,15,43,90,119,139,149,180],otros:[17,24,-30,70,92,-154,190],
  d:"Distancia social y emocional: poco interés por las relaciones, preferencia por la soledad y emociones de baja intensidad."},
