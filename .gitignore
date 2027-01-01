@@ -1,0 +1,23 @@
+# Resultados exportados (pueden contener datos personales)
+*.pdf
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores y herramientas
+.vscode/
+.idea/
+.claude/settings.local.json
+*.swp
+*~
+
+# Registros, temporales y entorno
+*.log
+*.tmp
+.env
+.env.*
+
+# Dependencias
+node_modules/
